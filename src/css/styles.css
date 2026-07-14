@@ -1,0 +1,62 @@
+/**
+  |============================
+  | Common styles shared by all pages
+  |============================
+*/
+@import url('./reset.css');
+
+:root {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    'Open Sans',
+    'Helvetica Neue',
+    sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #2e2f42;
+  background-color: #ffffff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+/* Home page navigation */
+.home-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 320px;
+  margin: 40px auto 0;
+}
+
+.home-nav a {
+  display: block;
+  padding: 12px 24px;
+  text-align: center;
+  font-weight: 500;
+  color: #ffffff;
+  background-color: #4e75ff;
+  border-radius: 8px;
+  transition: background-color 250ms ease;
+}
+
+.home-nav a:hover,
+.home-nav a:focus {
+  background-color: #6c8cff;
+}
